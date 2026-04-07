@@ -1,0 +1,7 @@
+version: 0.2
+phases:
+  build:
+    commands:
+      - echo "Starting Mock Backend Workflow..."
+      - sleep 45 # This simulates the work done in the Kozlov study
+      - echo "Workflow Complete."
